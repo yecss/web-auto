@@ -1,0 +1,11 @@
+base_url: "http://localhost:8080"
+admin_login_url: "http://localhost:8080/admin/login"
+success_path: "/admin/index"
+browser: "chromium"
+headless: false
+timeout: 10000
+viewport:
+  width: 1440
+  height: 900
+valid_username: "admin"
+valid_password: "admin123"

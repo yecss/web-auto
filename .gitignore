@@ -1,0 +1,11 @@
+__pycache__/
+.pytest_cache/
+.venv/
+logs/*
+!logs/.gitkeep
+reports/allure-results/*
+!reports/allure-results/.gitkeep
+reports/allure-report/*
+!reports/allure-report/.gitkeep
+reports/screenshots/*
+!reports/screenshots/.gitkeep
