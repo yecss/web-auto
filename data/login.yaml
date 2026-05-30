@@ -1,3 +1,29 @@
 fail:
   username: "wrong_user"
   password: "wrong_password"
+
+security:
+  sql_injection_usernames:
+    - "' OR '1'='1"
+    - "'; DROP TABLE users; --"
+    - "' UNION SELECT * FROM users --"
+  sql_injection_passwords:
+    - "' OR '1'='1"
+    - "' OR ''='"
+    - "1' OR '1'='1"
+  xss_payloads:
+    - "<script>alert('xss')</script>"
+    - "<img src=x onerror=alert('xss')>"
+    - "<iframe src='javascript:alert(1)'></iframe>"
+
+edge_cases:
+  empty:
+    username: ""
+    password: ""
+  spaces_only:
+    username: "   "
+    password: "   "
+  special_chars:
+    - "!@#$%^&*()"
+    - "你好世界"
+    - "<>&\"'"

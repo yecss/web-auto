@@ -30,3 +30,6 @@ class LoginPage(BasePage):
     def assert_stay_on_login(self) -> None:
         self.page.wait_for_timeout(1000)
         assert "/admin/login" in self.page.url
+
+    def get_error_message(self) -> str:
+        return self.locator_text(".error-message")
